@@ -1,0 +1,25 @@
+.mccs-intro{max-width:760px}
+.mccs-summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:16px 0;padding:16px;background:#fff;border:1px solid #c3c4c7}
+.mccs-score{font-size:14px;color:#50575e}
+.mccs-score span{font-size:40px;font-weight:600;line-height:1}
+.mccs-good span{color:#008a20}
+.mccs-fair span{color:#996800}
+.mccs-poor span{color:#d63638}
+.mccs-counts{display:flex;gap:16px;margin:0}
+.mccs-counts li{margin:0}
+.mccs-summary .description{flex-basis:100%;margin:0}
+.mccs-cat{margin-top:28px}
+.mccs-rule{background:#fff;border:1px solid #c3c4c7;border-left-width:4px;padding:4px 16px 8px;margin:0 0 12px}
+.mccs-rule h3{font-size:14px}
+.mccs-sev-error.mccs-rule{border-left-color:#d63638}
+.mccs-sev-warning.mccs-rule{border-left-color:#dba617}
+.mccs-sev-info.mccs-rule{border-left-color:#72aee6}
+.mccs-badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11px;background:#f0f0f1}
+.mccs-sev-error .mccs-badge{background:#fcf0f1;color:#8a2424}
+.mccs-sev-warning .mccs-badge{background:#fcf9e8;color:#614200}
+.mccs-sev-info .mccs-badge{background:#f0f6fc;color:#043959}
+.mccs-items{list-style:disc;margin-left:20px}
+.mccs-pro-note{color:#50575e;font-style:italic}
+.mccs-passed{margin:16px 0}
+.mccs-upsell,.mccs-review{background:#fff;border:1px solid #c3c4c7;padding:4px 16px;margin:20px 0;max-width:760px}
+.mccs-upsell ul{list-style:disc;margin-left:20px}
